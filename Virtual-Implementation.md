@@ -1,3 +1,5 @@
+* CIRCUIT-DIAGRAMS:
+
 1. Circuit connection of the DC Motor to Arduino Mega 2560:
 
 ![WhatsApp Image 2025-01-08 at 3 56 38 PM](https://github.com/user-attachments/assets/23964d9f-4b10-460d-9e2a-bdaab6d85712)
@@ -11,4 +13,10 @@
 
 4. Whole circuit connection:
 ![WhatsApp Image 2025-01-08 at 3 56 37 PM (1)](https://github.com/user-attachments/assets/3b63ccb4-8019-4e2c-8de2-dcfd7ee00488)
+
+* FLOWCHART:
+![WhatsApp Image 2025-01-09 at 5 33 18 PM](https://github.com/user-attachments/assets/c956bac4-78d0-4437-81ae-d97f18c67dbd)
+
+
+
 
