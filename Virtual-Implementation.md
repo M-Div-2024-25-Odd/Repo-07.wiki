@@ -17,6 +17,20 @@
 * FLOWCHART:
 ![WhatsApp Image 2025-01-09 at 5 33 18 PM](https://github.com/user-attachments/assets/c956bac4-78d0-4437-81ae-d97f18c67dbd)
 
+* Resource specification:
+1. 
+![image](https://github.com/user-attachments/assets/3f5236aa-512b-4b4f-b514-7f584fec4cae)
+
+2.
+![image](https://github.com/user-attachments/assets/d35fa577-d67d-4fa4-9bd0-c04ff4d11f34)
+
+3. Screw:
+![image](https://github.com/user-attachments/assets/f01970c8-05c2-40ca-9f04-7ae53c72b4ff)
+
+4.L-shape clamp:
+![image](https://github.com/user-attachments/assets/7d6e77ec-1e64-4660-a669-8955b3c66bb3)
+
+
 
 
 
