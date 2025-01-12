@@ -15,7 +15,17 @@
 ![WhatsApp Image 2025-01-08 at 3 56 37 PM (1)](https://github.com/user-attachments/assets/3b63ccb4-8019-4e2c-8de2-dcfd7ee00488)
 
 * FLOWCHART:
-![WhatsApp Image 2025-01-09 at 5 33 18 PM](https://github.com/user-attachments/assets/c956bac4-78d0-4437-81ae-d97f18c67dbd)
+1.sensing system  
+![image](https://github.com/user-attachments/assets/445e7502-fdf2-4c8e-8987-3595d3044e9b)
+
+
+![image](https://github.com/user-attachments/assets/ddc2f7f9-2b6f-48b0-9178-5d612e5c6f3d)
+
+4.flow chart
+![image](https://github.com/user-attachments/assets/178c9ecb-9a0a-44df-ab0a-57f3107f71c9)
+
+4.flow chart
+![image](https://github.com/user-attachments/assets/be75d236-0d7d-4566-91f7-17bef4c3fb9f)
 
 * Resource specification:
 1.           
