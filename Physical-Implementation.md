@@ -1,6 +1,6 @@
 ### **SPRINT 1**
 
-Making the frame
+**Making the frame**
 
 ![WhatsApp Image 2025-01-28 at 7 18 11 PM](https://github.com/user-attachments/assets/b74428e9-cf2e-479d-9009-9670b9a33e02)
 
@@ -11,7 +11,7 @@ Making the frame
 
 ### **SPRINT 2**
 
-PULLEY MECHANISM, RAIN-DETECTING SENSOR CONNECTIONS
+**PULLEY MECHANISM, RAIN-DETECTING SENSOR CONNECTIONS**
 
 ![WhatsApp Image 2025-01-28 at 7 28 58 PM](https://github.com/user-attachments/assets/76e086c6-7f7d-4d10-90f7-0667291cddaa)
 
@@ -21,7 +21,7 @@ PULLEY MECHANISM, RAIN-DETECTING SENSOR CONNECTIONS
 
 ### **SPRINT 3**
 
-Attachment of the covering material to the Frame, LED display:
+**Attachment of the covering material to the Frame, LED display:**
 
 ![WhatsApp Image 2025-01-28 at 7 34 46 PM](https://github.com/user-attachments/assets/af171389-eb88-4b47-9692-29c883c1bbfb)
 
