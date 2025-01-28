@@ -4,7 +4,7 @@
 
 ![WhatsApp Image 2025-01-28 at 7 18 11 PM](https://github.com/user-attachments/assets/b74428e9-cf2e-479d-9009-9670b9a33e02)
 
-## We used aluminum rods to construct the skeletal frame of the prototype, chosen for their lightweight, high strength, and durability. These rods provide stable support for the pulley, DC motor, and covering material, ensuring the structural integrity of the design. The framework evenly distributes weight, preventing imbalance and reducing strain on moving components. Aluminum's resistance to corrosion enhances the prototype's longevity, even in varying environmental conditions. This robust frame ensures the secure alignment of parts, contributing to the efficiency and reliability of the entire system.
+ We used aluminum rods to construct the skeletal frame of the prototype, chosen for their lightweight, high strength, and durability. These rods provide stable support for the pulley, DC motor, and covering material, ensuring the structural integrity of the design. The framework evenly distributes weight, preventing imbalance and reducing strain on moving components. Aluminum's resistance to corrosion enhances the prototype's longevity, even in varying environmental conditions. This robust frame ensures the secure alignment of parts, contributing to the efficiency and reliability of the entire system.
 
 ### **SPRINT 2**
 
